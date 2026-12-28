@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: posebusters
-  version: "0.6.5"
+  version: "0.7.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/posebusters-${{ version }}.tar.gz
-  sha256: 066d4e9589979bd72c5c1cfe49f3f7fd30246cacd63fa492c3b0d15bca5c4b12
+  sha256: 35e33f8bbfc5e44769120f3507354d281d7fcd8ef105a4413d0ecb9edc1f1010
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
